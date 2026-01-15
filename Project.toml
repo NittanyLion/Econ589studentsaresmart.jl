@@ -1,0 +1,13 @@
+name = "Econ589studentsaresmart"
+uuid = "606f15a5-63fc-4ab2-a2b5-c77612f1f3b2"
+authors = ["Joris Pinkse <pinkse@gmail.com> and contributors"]
+version = "1.0.0-DEV"
+
+[compat]
+julia = "1.11"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]
